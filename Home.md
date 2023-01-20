@@ -1,3 +1,3 @@
 # WELCOME 
 # AUTOMATIC BHEL MIXING MACHINE
-# Mentor-Sachidanand Sir
+# Mentor- Prof. Sachidananda T G
